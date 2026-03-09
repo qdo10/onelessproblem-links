@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OneLessProblem — Guides That Actually Help</title>
+<meta name="description" content="No-BS guides for real life. Skincare, apartments, budgeting — one less problem at a time.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: #0F1923;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px 60px;
+  }
+
+  .container {
+    max-width: 420px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .avatar {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    border: 3px solid #0D9488;
+    object-fit: cover;
+    margin-bottom: 16px;
+  }
+
+  .name {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+
+  .handle {
+    font-size: 14px;
+    color: #94A3B8;
+    margin-bottom: 6px;
+  }
+
+  .bio {
+    font-size: 14px;
+    color: #CBD5E1;
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 32px;
+    max-width: 320px;
+  }
+
+  .links {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .link-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    padding: 16px 20px;
+    text-decoration: none;
+    color: #ffffff;
+    transition: all 0.2s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .link-card:hover {
+    background: rgba(13, 148, 136, 0.15);
+    border-color: rgba(13, 148, 136, 0.4);
+    transform: translateY(-2px);
+  }
+
+  .link-card:active {
+    transform: translateY(0);
+  }
+
+  .link-emoji {
+    font-size: 24px;
+    flex-shrink: 0;
+    width: 36px;
+    text-align: center;
+  }
+
+  .link-text {
+    flex: 1;
+  }
+
+  .link-title {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 2px;
+  }
+
+  .link-desc {
+    font-size: 12px;
+    color: #94A3B8;
+    line-height: 1.4;
+  }
+
+  .link-badge {
+    background: #0D9488;
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 6px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    flex-shrink: 0;
+  }
+
+  .link-arrow {
+    color: #64748B;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+
+  .divider {
+    width: 40px;
+    height: 2px;
+    background: rgba(255, 255, 255, 0.1);
+    margin: 20px 0;
+    border-radius: 1px;
+  }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #64748B;
+    margin-bottom: 12px;
+    align-self: flex-start;
+  }
+
+  .footer {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 12px;
+    color: #475569;
+  }
+
+  .footer a {
+    color: #0D9488;
+    text-decoration: none;
+  }
+
+  /* Subtle gradient glow behind avatar */
+  .avatar-glow {
+    position: relative;
+  }
+  .avatar-glow::before {
+    content: '';
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    right: -8px;
+    bottom: -8px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(13,148,136,0.3) 0%, transparent 70%);
+    z-index: -1;
+  }
+
+  /* Price tag style */
+  .link-price {
+    font-size: 13px;
+    font-weight: 700;
+    color: #0D9488;
+    flex-shrink: 0;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- PROFILE -->
+  <div class="avatar-glow">
+    <img class="avatar" src="avatar.jpg" alt="Profile photo" onerror="this.style.display='none'">
+  </div>
+  <div class="name">OneLessProblem</div>
+  <div class="handle">@onelessproblem</div>
+  <div class="bio">No-BS guides for real life problems.<br>One less thing to figure out on your own.</div>
+
+  <!-- PRODUCTS -->
+  <div class="links">
+
+    <div class="section-label">📚 Guides</div>
+
+    <a class="link-card" href="https://onelessproblem.gumroad.com/l/clearskinplaybook" target="_blank">
+      <span class="link-emoji">🧴</span>
+      <div class="link-text">
+        <div class="link-title">The Men's Clear Skin Playbook</div>
+        <div class="link-desc">Beat acne with a 5-min routine. 12-week plan, product recs, budget tiers.</div>
+      </div>
+      <span class="link-badge">New</span>
+    </a>
+
+    <a class="link-card" href="https://onelessproblem.gumroad.com/l/firstapartmentkit" target="_blank">
+      <span class="link-emoji">🏠</span>
+      <div class="link-text">
+        <div class="link-title">The First Apartment Kit</div>
+        <div class="link-desc">Everything you need for your first place. Guide + 5 printable checklists.</div>
+      </div>
+      <span class="link-price">$19.99</span>
+    </a>
+
+    <div class="divider"></div>
+
+    <div class="section-label">🔗 Follow</div>
+
+    <a class="link-card" href="https://www.tiktok.com/@onelessproblem" target="_blank">
+      <span class="link-emoji">🎵</span>
+      <div class="link-text">
+        <div class="link-title">TikTok</div>
+        <div class="link-desc">Daily tips & real talk</div>
+      </div>
+      <span class="link-arrow">→</span>
+    </a>
+
+    <!--
+    <a class="link-card" href="https://www.instagram.com/onelessproblem" target="_blank">
+      <span class="link-emoji">📸</span>
+      <div class="link-text">
+        <div class="link-title">Instagram</div>
+        <div class="link-desc">Reels & guides</div>
+      </div>
+      <span class="link-arrow">→</span>
+    </a>
+    -->
+
+  </div>
+
+  <div class="footer">
+    © 2026 OneLessProblem
+  </div>
+
+</div>
+
+</body>
+</html>
